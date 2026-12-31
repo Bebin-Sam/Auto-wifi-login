@@ -8,23 +8,35 @@ Built for the IIIT Kottayam Fortinet portal, but it auto-detects and works with 
 common portal types (Fortinet, Sophos/Cyberoam, MikroTik, and ordinary HTML login
 forms).
 
-## Install (Android)
+Your username and password are stored **only on your own device** — encrypted in the
+Android keystore on phones, in Windows DPAPI on Windows, and in KDE Wallet on Linux.
+Nothing is uploaded anywhere.
 
-1. Download **WiFi-Auto-Login-v1.2.apk** from this repo.
-2. Open it on your phone. If Android warns about installing from an unknown source,
-   allow it for your browser/file manager, then tap Install.
-3. Open the app, enter your Wi-Fi **username** and **password**, and tap **Save**.
+## Android
+
+1. Download **WiFi-Auto-Login-v1.2.apk** and open it on your phone. If Android warns
+   about an unknown source, allow it for your browser/file manager, then tap Install.
+2. Open the app, enter your Wi-Fi **username** and **password**, tap **Save**.
    Leave "Login page address" empty — the app finds it on its own.
-4. Tap **Allow background running**, and lock the app in Recent apps so the phone
-   doesn't close it.
+3. Tap **Allow background running** and lock the app in Recent apps.
 
-That's it. The status at the top shows when it last checked, and the Activity log
-shows each sign-in.
+On phones that aggressively kill background apps (OPPO, Huawei, Xiaomi), turn off
+battery optimisation for the app or it may stop running after a while. Android 8.0+.
 
-### Notes
+## Windows
 
-- Your username and password are stored **only on your device**, with the password
-  encrypted in the Android keystore. Nothing is uploaded anywhere.
-- On phones that aggressively kill background apps (OPPO, Huawei, Xiaomi), make sure
-  battery optimisation is turned off for the app, or it may stop running after a while.
-- Works on Android 8.0 and newer.
+1. Download **WiFi-Auto-Login-Windows-v1.2.zip** and extract it.
+2. Double-click **Setup.bat**. If SmartScreen appears, click More info -> Run anyway.
+3. Enter your Wi-Fi username and password; leave the login page empty.
+
+It then runs hidden in the background and starts with Windows. Re-run Setup.bat to
+change the password; run Uninstall.bat to remove it.
+
+## Linux (Fedora KDE Plasma)
+
+1. Download **WiFi-Auto-Login-Linux-v1.2.tar.gz**, extract it, open a terminal in the
+   folder.
+2. Run `bash install.sh` and enter your Wi-Fi username and password (login page empty).
+
+It installs a systemd user service that starts when you log in. Check it with
+`systemctl --user status wifi-auto-login`; remove it with `bash install.sh --uninstall`.
