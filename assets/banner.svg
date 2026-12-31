@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<rect width="1200" height="360" rx="24" fill="#0a0a0a"/>
+<rect width="1200" height="360" rx="24" fill="none" stroke="#1c2230" stroke-width="2"/>
+<path d="M 127.1 291.0 A 150 150 0 0 1 372.9 291.0" fill="none" stroke="#3b82f6" stroke-width="16" stroke-linecap="round" opacity="0.55"/>
+<path d="M 164.0 265.2 A 105 105 0 0 1 336.0 265.2" fill="none" stroke="#3b82f6" stroke-width="16" stroke-linecap="round" opacity="0.70"/>
+<path d="M 199.2 240.6 A 62 62 0 0 1 300.8 240.6" fill="none" stroke="#3b82f6" stroke-width="16" stroke-linecap="round" opacity="0.85"/>
+<circle cx="250" cy="199" r="15" fill="#3b82f6"/><circle cx="320" cy="109" r="42" fill="#22c55e"/><path d="M 300 111 l 13 14 l 26 -28" fill="none" stroke="#0a0a0a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="470" y="150" fill="#f4f6fb" font-size="68" font-weight="800">Auto WiFi Login</text>
+<text x="472" y="208" fill="#8b94a7" font-size="29" font-weight="500">Never get logged out of campus Wi-Fi again.</text>
+<g transform="translate(472,250)">
+<rect x="0" y="0" width="150" height="40" rx="20" fill="#121722" stroke="#28303f"/><text x="75" y="26" fill="#f4f6fb" font-size="18" text-anchor="middle">Android</text>
+<rect x="166" y="0" width="150" height="40" rx="20" fill="#121722" stroke="#28303f"/><text x="241" y="26" fill="#f4f6fb" font-size="18" text-anchor="middle">Windows</text>
+<rect x="332" y="0" width="130" height="40" rx="20" fill="#121722" stroke="#28303f"/><text x="397" y="26" fill="#f4f6fb" font-size="18" text-anchor="middle">Linux</text>
+</g>
+</svg>

@@ -1,0 +1,10 @@
+# Build output
+android/build/
+*.keystore
+*.jks
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
