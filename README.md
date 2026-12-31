@@ -3,6 +3,11 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/Bebin-Sam/Auto-wifi-login/raw/main/dist/WiFi-Auto-Login-v1.2.apk"><img alt="Download APK for Android" src="https://img.shields.io/badge/⬇%20Download%20APK-Android-22c55e?style=for-the-badge&labelColor=0a0a0a"></a>
+</p>
+
+<p align="center">
+  <img alt="Version" src="https://img.shields.io/badge/version-1.2-22c55e?style=flat&labelColor=0a0a0a">
   <img alt="Platforms" src="https://img.shields.io/badge/platforms-Android%20%7C%20Windows%20%7C%20Linux-3b82f6?style=flat&labelColor=0a0a0a">
   <img alt="Android" src="https://img.shields.io/badge/Android-8.0%2B-22c55e?style=flat&labelColor=0a0a0a">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-f4f6fb?style=flat&labelColor=0a0a0a">
@@ -16,11 +21,13 @@ It was built for the IIIT Kottayam Fortinet portal, but it auto-detects the port
 
 ## Download
 
-| Platform | File |
+Tap your platform to download:
+
+| Platform | Download |
 | --- | --- |
-| **Android** (phone / tablet) | [WiFi-Auto-Login-v1.2.apk](dist/WiFi-Auto-Login-v1.2.apk?raw=1) |
-| **Windows** | [WiFi-Auto-Login-Windows-v1.2.zip](dist/WiFi-Auto-Login-Windows-v1.2.zip?raw=1) |
-| **Linux** (Fedora / KDE) | [WiFi-Auto-Login-Linux-v1.2.tar.gz](dist/WiFi-Auto-Login-Linux-v1.2.tar.gz?raw=1) |
+| **Android** (phone / tablet) | [**Download APK**](https://github.com/Bebin-Sam/Auto-wifi-login/raw/main/dist/WiFi-Auto-Login-v1.2.apk) |
+| **Windows** | [Download .zip](https://github.com/Bebin-Sam/Auto-wifi-login/raw/main/dist/WiFi-Auto-Login-Windows-v1.2.zip) |
+| **Linux** (Fedora / KDE) | [Download .tar.gz](https://github.com/Bebin-Sam/Auto-wifi-login/raw/main/dist/WiFi-Auto-Login-Linux-v1.2.tar.gz) |
 
 ## How it works
 
